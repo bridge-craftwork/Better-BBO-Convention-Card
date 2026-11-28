@@ -3,10 +3,10 @@
   "tagline": "Print, back up and share BBO convention cards",
   "priority": "high",
   "extension_manifest": "manifest.json",
-  "next_step": "All four stores submitted 27 Nov; waiting on reviews",
+  "next_step": "Edge live 28 Nov; Chrome, Firefox and the Mac App Store in review",
   "stores": {
     "chrome": "ebngdpiafphdhbhcbljafpdanemhofgf",
-    "firefox": "better-bbo-convention-card",
-    "edge": "pjjbclpmnnpbaibdomplffibmabljoka"
+    "edge": "pjjbclpmnnpbaibdomplffibmabljoka",
+    "firefox": "better-bbo-convention-card"
   }
 }

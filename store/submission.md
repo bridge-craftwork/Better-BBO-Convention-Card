@@ -15,7 +15,7 @@ differs, it says why.
 | Store | Status |
 |---|---|
 | Chrome Web Store | **1.0.0 submitted 27 Nov**, a first listing, from the developer dashboard; pending review; item id ebngdpiafphdhbhcbljafpdanemhofgf |
-| Edge | **1.0.0 submitted 27 Nov**, a first listing, from Partner Center (the API refuses a first submission); product id 1753b319-4417-422a-9378-b542e61eb2f5 |
+| Edge | **1.0.0 published** 28 Nov, [listing](https://microsoftedge.microsoft.com/addons/detail/pjjbclpmnnpbaibdomplffibmabljoka) (Edge's public API: version 1.0.0, Productivity). Submitted 27 Nov from Partner Center; product id 1753b319-4417-422a-9378-b542e61eb2f5, store id 0RDCKD5QB6ZP, crx id pjjbclpmnnpbaibdomplffibmabljoka |
 | Firefox | **1.0.0 submitted 27 Nov**, a first listing created through the API (`upload-browsers.mjs firefox --submit`): add-on 3144782, slug `better-bbo-convention-card`, awaiting review, source archive attached |
 | Mac App Store | **1.0.0 build 202611271833 submitted 27 Nov**, Waiting for Review; app id 6840230386 |
 
