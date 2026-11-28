@@ -80,7 +80,8 @@ Lessons:
 | Paste the notes for certification into Partner Center (Claude writes them to a text file to copy; only `--submit` sends them, and a first listing can't use it). Also search terms and screenshot titles, from `store/submission.md` | Rick | done 27 Nov |
 | **Publish**: the first one only from Partner Center (the API says "Can't create new extension"). Updates after that go through the API | Rick | done 27 Nov |
 
-The API has no status call: check Overview for "In review".
+The API has no status call: check Overview for "In review". Better BBO CC's
+first listing went live overnight (submitted 27 Nov, live 28 Nov).
 
 ---
 
@@ -96,7 +97,8 @@ shows the Markdown.
 |---|---|---|
 | New item, upload the zip, listing, Privacy practices tab, permission reasons, reviewer notes ("Additional instructions" is dashboard-only), submit | Rick, pasting from `store/submission.md`; Claude opens the files | done 27 Nov |
 
-Chrome often publishes without an email: check the dashboard.
+Chrome often publishes without an email: check the dashboard. Better BBO CC's
+first listing was approved the same day it was submitted (27 Nov).
 
 ---
 
@@ -105,7 +107,7 @@ Chrome often publishes without an email: check the dashboard.
 | Step | Who | Better BBO CC |
 |---|---|---|
 | Record each store's status and link in `store/submission.md` | Claude | submissions recorded 27 Nov; links once approved |
-| Add each store's id to `.dashboard-app.json` `stores` (`chrome`: item id, `edge`: store or crx id, `firefox`: slug) so the Vibe Dashboard tracks them; the Mac app is found from the Xcode project once it's on `main` | Claude | firefox and chrome added 27 Nov; edge once its listing is public |
+| Add each store's id to `.dashboard-app.json` `stores` (`chrome`: item id, `edge`: store or crx id, `firefox`: slug) so the Vibe Dashboard tracks them; the Mac app is found from the Xcode project once it's on `main` | Claude | all three added (edge 28 Nov, its crx id) |
 | Install links on the product page (bridge-craftwork-site) | Claude PR, Rick merges | |
 
 ---
