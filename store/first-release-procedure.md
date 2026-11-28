@@ -97,7 +97,8 @@ shows the Markdown.
 |---|---|---|
 | New item, upload the zip, listing, Privacy practices tab, permission reasons, reviewer notes ("Additional instructions" is dashboard-only), submit | Rick, pasting from `store/submission.md`; Claude opens the files | done 27 Nov |
 
-Chrome often publishes without an email: check the dashboard.
+Chrome often publishes without an email: check the dashboard. Better BBO CC's
+first listing was approved the same day it was submitted (27 Nov).
 
 ---
 
