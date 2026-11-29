@@ -15,6 +15,7 @@ refuses a competitor's browser in a screenshot).
 | `3-print.png` | What Print prints for "This page, as BBO shows it": the whole card on one landscape page |
 | `4-acbl-pdf.png` | The card as the ACBL Classic PDF, with the dialog's defaults: entries in green, flat |
 | `5-import.png` | The import question for a card that differs from one on BBO: keep, replace or keep both, with which copy is newer |
+| `6-list.png` | For the product page on bridge-craftwork.com only, not the stores: the Account panel alone, with Import and Export at the top, the stock cards hidden and the list sorted by Title. Blurred harder, since it's shown larger. Not kept here: the site keeps its copy (`site/bbo-cc/screenshots/bbo-cc-6-list.png`, the last part-row trimmed) |
 
 The card pages and PDFs use BBO's stock **ACBL SAYC**, which names nobody;
 the list blurs every partner and every card title that holds a name. The two

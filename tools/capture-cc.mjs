@@ -99,16 +99,16 @@ const list = page.frames().find((f) => f.url().includes('acblCCFM'))
 if (!list) throw new Error('the convention card list did not open')
 await list.locator('button', { hasText: 'Import from PDF or JSON' }).waitFor()
 
-async function blurList() {
-  await list.evaluate((safe) => {
+async function blurList(px = 5) {
+  await list.evaluate(([safe, px]) => {
     const ok = new Set(safe)
     for (const row of document.querySelectorAll('a.card-item')) {
       for (const el of row.querySelectorAll('*')) {
         if (el.children.length || !el.textContent.trim()) continue
-        el.style.filter = ok.has(el.textContent.trim()) ? '' : 'blur(5px)'
+        el.style.filter = ok.has(el.textContent.trim()) ? '' : `blur(${px}px)`
       }
     }
-  }, [...SAFE])
+  }, [[...SAFE], px])
 }
 async function shot(p, name) {
   await p.mouse.move(2, 2)
@@ -200,6 +200,25 @@ await blurList()
 await shot(page, '5-import')
 await list.locator('button[value="keep"]').click()
 await page.waitForTimeout(2000)
+
+// 6. The list alone, for the product page: Import and Export at the top, BBO's
+//    stock cards hidden, the cards sorted by Title. Hide and the sort live in
+//    the extension's storage in this copy of the profile only. Cropped to the
+//    Account panel, from its tabs down.
+await list.locator('.bbcc-stock-toggle').click()
+await list.locator('h5[data-bbcc-sort="title"]').filter({ visible: true }).first().click()
+await page.waitForTimeout(800)
+// Shown larger than the store set, so blurred harder.
+await blurList(9)
+await page.mouse.move(2, 2)
+await page.waitForTimeout(400)
+const panel = await (await list.frameElement()).boundingBox()
+const top = Math.max(0, panel.y - Number(process.env.TABS ?? 46))
+await page.screenshot({
+  path: path.join(OUT, '6-list.png'),
+  clip: { x: panel.x, y: top, width: panel.width, height: 800 - top },
+})
+console.log('wrote', path.join(OUT, '6-list.png'))
 
 await page.goto('about:blank').catch(() => {})
 await ctx.close()
