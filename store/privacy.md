@@ -81,5 +81,4 @@ Open source, released under The Unlicense:
 
 ## Contact
 
-Questions or problems:
-<https://github.com/bridge-craftwork/Better-BBO-Convention-Card/issues>.
+Questions or problems: <bridge.craftwork@gmail.com>.

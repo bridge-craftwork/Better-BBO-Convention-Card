@@ -45,7 +45,7 @@ No analytics, no tracking, no accounts. Open source.
 bridge,BBO,convention card,ACBL,PDF,print,export,import,partnership,bidding
 
 ## URLs
-Support URL: https://github.com/bridge-craftwork/Better-BBO-Convention-Card/issues
+Support URL: https://bridge-craftwork.com/bbo-cc/
 Privacy policy URL: https://bridge-craftwork.com/bbo-cc/privacy/
 
 ## Copyright

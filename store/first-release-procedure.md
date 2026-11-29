@@ -19,6 +19,7 @@ becomes the template.
 |---|---|---|
 | Icon approved | Rick | done 26 Nov |
 | Privacy page live on bridge-craftwork-site (every store checks the URL) | Claude PR, Rick merges | done 26–27 Nov |
+| Support: the product page on bridge-craftwork.com as every store's support URL, and **bridge.craftwork@gmail.com** as the support email (the product and privacy pages show it). Not GitHub issues: that's for programmers | Claude | changed 28 Nov, after submitting: AMO through its API; the App Store's waits for the next version (no edits in review); Chrome and Edge in their dashboards |
 | Screenshots, 1280×800 at 2× (one set for every store) | Claude (`tools/capture-*.mjs`), only when Rick is off BBO | done 27 Nov |
 | Tested on the real site in Chrome, Firefox and Safari | Rick, Claude scripts what it can | done 27 Nov |
 | Safari app window: a Getting started list, ending with **Always Allow on Every Website** (Safari can't pre-grant sites; the toolbar button is grey until allowed) | Claude | done 27 Nov |

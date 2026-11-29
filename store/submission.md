@@ -81,10 +81,18 @@ https://bridge-craftwork.com/bbo-cc/privacy/
 https://bridge-craftwork.com/bbo-cc/
 ```
 
-**Support URL**
+**Support URL**: the product page, which gives the support email. GitHub
+issues were the support link until 28 Nov 2026; Rick: that's a programmer's
+interface, not an end user's.
 
 ```
-https://github.com/bridge-craftwork/Better-BBO-Convention-Card/issues
+https://bridge-craftwork.com/bbo-cc/
+```
+
+**Support email** (Chrome, Edge, Firefox)
+
+```
+bridge.craftwork@gmail.com
 ```
 
 **Official URL** (Chrome): leave as None, as Fetch and DD do. It only offers
