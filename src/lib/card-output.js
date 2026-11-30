@@ -63,12 +63,22 @@ export async function cardFromPdf(bytes) {
   return { card, notes }
 }
 
-/** What an import file holds: `{ cards, exported_at?, notes }`, from our JSON or a PDF. */
+/** What an import file holds: `{ cards, exported_at?, notes }`, from our JSON, the card editor's or Bridge Classroom's, or a PDF. */
 export async function readImportFile(file) {
   const bytes = ownBytes(await file.arrayBuffer())
   if (isPdf(bytes)) {
     const { card, notes } = await cardFromPdf(bytes)
     return { cards: [card], notes }
   }
-  return { ...JSON.parse(new TextDecoder().decode(bytes)), notes: [] }
+  const parsed = JSON.parse(new TextDecoder().decode(bytes))
+  const { isBundle } = await import('@bridge-craftwork/convention-card/js/cardBundle.js')
+  if (Array.isArray(parsed?.cards) && !isBundle(parsed)) return { ...parsed, notes: [] }
+  // A card saved from the card editor or Bridge Classroom, or their "Export
+  // all" file: each card as BBO's
+  const [{ importCards }, { exportBboCard }] = await Promise.all([
+    import('@bridge-craftwork/convention-card/js/importCard.js'),
+    import('@bridge-craftwork/convention-card/js/bbo.js'),
+  ])
+  const records = await importCards(parsed)
+  return { cards: records.map((r) => exportBboCard(r.card_data, { name: r.name })), notes: [] }
 }

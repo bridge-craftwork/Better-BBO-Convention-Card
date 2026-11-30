@@ -101,6 +101,15 @@ describe('import from PDF', () => {
     expect(await readImportFile(pdfFile(json))).toEqual({ exported_at: 'x', cards: [{ title: 'A' }], notes: [] })
   })
 
+  it('reads a card saved from the card editor or Bridge Classroom', async () => {
+    const record = await recordFromFetch(xml)
+    const saved = { schema: 'bridge-classroom/card_data@v1', name: 'BMW', card_data: record.card_data }
+    const { cards } = await readImportFile(pdfFile(new TextEncoder().encode(JSON.stringify(saved))))
+    expect(cards).toHaveLength(1)
+    expect(cards[0].title).toBe('BMW')
+    expect(cards[0].fields.names).toBe('Rick and Art')
+  })
+
   it.each(['classic', 'new'])('reads an unedited %s PDF back as the card, date and all', async (template) => {
     const card = parseCardFetch(xml)
     card.fields.bbccSaved = '1793640000'
